@@ -1,0 +1,10 @@
+فاز,هدف,دسته‌بندی محوری,زمان تقریبی (روز ~8hrs),تسک‌ها - estimate
+Phase 1 — اصلاحات فوری و ساختاری,اصلاحات ظاهری–فنی فوری، رفع مشکلات HTML/CSS، آماده‌سازی برای مهاجرت,Migration Prep,5–6 روز,-  صفحات فعلی Component - layout - pages-actions - server issues
+,,Frontend Cleanup - 1-2 days,,-seo--critical-  رفع مشکلات CSS، ریختگی‌ها، فاصله‌ها، align- اصلاح Sticky و Scroll- تست موبایل و ریسپانسیو
+,,Structure Fixing - 1-2days,,"-  X inline-stylex -first-CSS- بهبود ساختار HTML (heading, semantic tags)- بازطراحی هدر/فوتر- اصلاح جداول و نمایش موبایل"
+Phase 2 — بهبود UX، SEO و ساختار,افزودن Schema، بهبود Routing، Category Pages، محتوا، آماده‌سازی SEO,SEO Enhancements,6-7.5 روز,"- Favicon + manifest.json- URL Structuring / Clean URLs- LocalBusiness, Org, Article Schema- Google Search Console cleanup & sitemap- meta tags و canonical URLs- سرعت صفحات (Lighthouse)"
+,,UX & Layout,,"-  UX صفحات خدمات- Navigation و Mobile Menu-  (comments,, About,.…)- SEO- readability،seo,accss-...google next reqs- بررسی فرم‌ها و CTA- مرور ریسپانسیو موبایل"
+,,Migration Prep (Next.js),,"consts,utils,globals-shared variables - high order - compntt-conditionals fixes"
+Phase 3 — امنیت، پنل مدیریت، Captcha و SMS,امنیت، کنترل کاربران، CMS سبک، SMS/OTP، Captcha، مدیریت پیام‌ها,Security,8-12 روز,-  فرم‌ها و ورودی‌ها- Google reCAPTCHA-  basic rate-limit-  XSS/SQL vulnerabilities
+,,Admin Panel / CMS,,(CKEditor / Markdown)-panel..- اضافه کردن permissions / roles 
+,,SMS & OTP,,- پنل SMS-  OTP API- UI OTP 
